@@ -1,4 +1,4 @@
 {
-  "notes": "1.6.2 — eksport na karty Yoto znowu zapisuje pliki, dlugie sciezki sa obslugiwane zamiast pomijane, praca w tle nie zatrzymuje sie do konca sesji",
-  "version": "1.6.2"
+  "notes": "1.7.0 — silnik pobierania w instalatorze, podglad wklejonych linkow YouTube Music i Spotify w Odkrywaniu, koniec z oknami terminala",
+  "version": "1.7.0"
 }
