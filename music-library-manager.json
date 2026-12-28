@@ -1,4 +1,4 @@
 {
-  "notes": "1.8.2 — okladka utworu w odtwarzaczu Windows po kliknieciu Odtworz; w 1.8: okladki i kafelki albumow, karty Yoto, automatyczna kopia na nosniku i zwalnianie miejsca",
-  "version": "1.8.2"
+  "notes": "1.11.0 — edytor kart Yoto: wlasna nazwa, kolejnosc, tytuly i okladka; w 1.10: biblioteka wedlug wykonawcow, albumow i utworow; w 1.9: kolejka z postepem, zatrzymywaniem i wznawianiem",
+  "version": "1.11.0"
 }
